@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+    background: linear-gradient(135deg, #e8e5ff, #fce4ec, #e0f7fa);
+    color: #292541;
+}
+
+.container {
+    width: 100%;
+    max-width: 490px;
+    padding: 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 25px;
+    box-shadow: 0 15px 45px rgba(50, 40, 90, 0.13);
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8275c9;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+h1 span {
+    color: #8874d6;
+}
+
+.subtitle {
+    color: #77738b;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.converter {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ded9f2;
+    border-radius: 12px;
+    background: #faf9ff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #8874d6;
+    box-shadow: 0 0 0 3px rgba(136, 116, 214, 0.12);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 12px;
+    background: #8874d6;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #6e5abd;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    margin-top: 10px;
+    background: #eeeafa;
+    color: #62548f;
+}
+
+.clear-btn:hover {
+    background: #e1daf7;
+}
+
+#message {
+    font-size: 12px;
+    margin-top: 12px;
+    min-height: 18px;
+    color: #d0445a;
+}
+
+.results {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eeeaf7;
+}
+
+.results h2 {
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.result-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    margin-top: 10px;
+    border-radius: 12px;
+    background: #f5f2ff;
+    font-size: 13px;
+}
+
+.result-card strong {
+    color: #7460c4;
+    font-size: 15px;
+}
+
+footer {
+    margin-top: 25px;
+    color: #9993ad;
+    font-size: 11px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
